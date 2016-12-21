@@ -1,22 +1,3 @@
-# zstack-constants
-Exports TI Z-Stack Constants of AF, SYS, ZDO, MAC, UTIL, SAPI, and DBG layers.  
-
-[![Travis branch](https://img.shields.io/travis/zigbeer/zstack-constants/master.svg?maxAge=2592000)](https://travis-ci.org/zigbeer/zstack-constants)
-[![npm](https://img.shields.io/npm/v/zstack-constants.svg?maxAge=2592000)](https://www.npmjs.com/package/zstack-constants)
-[![npm](https://img.shields.io/npm/l/zstack-constants.svg?maxAge=2592000)](https://www.npmjs.com/package/zstack-constants)
-
-<br />
-
-## Table of Contents
-
-1. [Overiew](#Overiew)  
-2. [Installation](#Installation)  
-3. [Usage](#Usage)  
-4. [Status Getter](#Status)  
-5. [Table of Constants](#Table)  
-
-<br />
-
 <a name="Overiew"></a>  
 ## 1. Overview  
 
